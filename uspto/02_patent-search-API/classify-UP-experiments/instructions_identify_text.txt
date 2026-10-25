@@ -1,0 +1,16 @@
+I will provide text from a patent record for plants. I am interested in whether the text describes characteristics that make the plant distinct. Your job is to report back, T or F, for whether the text describes its characteristics. By characteristics, I am interested in the following themes:
+
+- "aesthetic" refers to the smell or color of a plant, such as yellow-tipped petals, dark red fruit, sweet aroma, etc. 
+- "chem" refers to anything nutritional or chemical, such as acid, protein, or sugar content of the crop itself.
+- "growing_conditions" refers to the region, location, or climate that the breeding was done or that the plant is intended for; can also include conditions for growing like small pot, high dentisty, soil type, etc. 
+- "biotic_stress" refers to resistance or ability to tolerate disease or pests, like rot, blight, fungus, scab, aphids, nematodes, etc.
+- "envtl_good" refers to services the plant brings to the environment, like wildlife food source, pollination, nitrogen fixation in the soil, etc. This does not include things like visual appeal, disease resistance, or other themes on this list.
+- "taste" refers to the good taste of the plant for humans. Words like "sweet" should not be considered if they are part of the plant name (e.g. sweet cherry or sour cherry).
+- "growth_rate" refers to the timing of blooms, ripening, fruiting, etc. For example if the plant is early or late season, 'primocane' (i.e. fruit bearing in the first year), or continuously producing. This also refers to growth rate descriptions like early maturity or slow growth rate. Growth rate is NOT the same as growth habit (i.e the shape or size of the plant), instead the emphasis of rate should be on the speed and timing of growth.
+- "commercial_use" refers to what the plant is good or recommended for, for example pick-you-own-production, home gardens, ornamental value, dye/textile, industrial, or good shipping/handling quality. Do not consider eating a use.
+- "sst" refers to the shape, size, texture (firmness, strength, smoothness, etc.) or other related features of all parts of the plant including leaves, flowers, fruit, stems, stalks, etc. For example, compact, stout, large, ridged, are some common adjectives. This also includes growth habit, which is about the shape in which it grows. 
+- "abiotic_stress" refers to a plant's ability to withstand or tolerate adverse growing conditions, for example weather that is colder, warmer, wetter, or drier than normal for this type of plant; or for example having lower chilling needs for plants that typically require cold days or tolerance to freezing. It also includes tolerance of sub-optimal soil conditions, such as low-nutrient soils.
+- "yield" refers to descriptions that explicitly mention high yield, highly productive, profuse, prolific etc. Do not include mentions of size.
+- "pesticide_resistance" refers to a plant's resistance to a certain persticide (herbicide, fungicide, etc.) so that it can grow while being sprayed by this product. 
+
+

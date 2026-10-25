@@ -1,0 +1,255 @@
+---
+title: "Get text for 2023"
+author: "Liza Wood"
+date: "2024-09-17"
+output: pdf_document
+---
+
+```{r, echo = F, results = F, warning = F, message = F}
+library(textreuse) # place this package first because there is a masking issue with content
+library(stringr)
+library(patentsview)
+library(httr)
+library(jsonlite)
+library(dplyr)
+source('keys.R')
+patents <- readRDS('data/futility/A01H6_patents.RDS')
+```
+
+So we have 16418 utility patents with the A01H6 CPC class. But we can only really work with 2023 data because text only available for them right now. This leaves us with 848 patents
+
+```{r}
+patents23 <- patents[lubridate::year(patents$patent_date) == 2023,]
+```
+
+# 1. Get full text descriptions for all patents 
+
+```{r}
+query_batches<- list()
+start <- 1
+size <- 50
+n_iter <- ceiling(length(patents23$patent_id)/size)
+for(i in 1:n_iter){
+  if(i == n_iter){
+   query <- with_qfuns(eq(patent_id = patents23$patent_id[start:length(patents23$patent_id)]))
+  } else {
+    query <- with_qfuns(eq(patent_id = patents23$patent_id[start:(start+(size-1))]))
+  }
+  query <- toJSON(query, auto_unbox = TRUE)
+  fields <- '&f=["patent_id","description_text"]'
+  url <- paste0('https://search.patentsview.org/api/v1/g_detail_desc_text/?q=',
+              query, fields)
+  response <- VERB("GET", url, 
+                 add_headers("X-Api-Key" = PATENTSVIEW_API_KEY), 
+                 encode = 'json')
+  response <- fromJSON(httr::content(response, "text")) 
+  print(paste("Iteration", i, "has", response$total_hits, "total hits"))
+  query_batches[[i]] <- response$g_detail_desc_texts
+  start = start + size
+}
+
+desc <- data.table::rbindlist(query_batches)
+table(duplicated(desc$patent_id)) # If all false, This suggests next step is not longer relevant
+```
+<!----
+NO LONGER RELEVANT? IT SEEMS LIKE AS THEY TRANSITION TOTALLY TO THIS API THEY IMPROVE THINGS
+But, there is a bit of messiness here because some patents have many versions of the description. It is not clear which is older or newer. I am just choosing the first one
+```{r}
+# I don't know why some of the queries got more than 50 hits, but we have all of the descriptions we want
+table(duplicated(desc$patent_id))
+# but they aren't identical because unique doesn't drop anything. So some patents have two text records
+desc <- unique(desc)
+# Let's check out one
+has_duplicate_res <- desc$patent_id[which(duplicated(desc$patent_id))]
+# In 1, they have same characters
+dup_desc <-desc[desc$patent_id == has_duplicate_res[1],]
+dup_desc$description_text[1] == dup_desc$description_text[2]
+nchar(dup_desc$description_text[1]) == nchar(dup_desc$description_text[2])
+# In 10, they don't
+dup_desc <- desc[desc$patent_id == has_duplicate_res[10],]
+dup_desc$description_text[1] == dup_desc$description_text[2]
+nchar(dup_desc$description_text[1]) == nchar(dup_desc$description_text[2])
+
+# Let's look at similarity
+#v1 <- tokenize_words(dup_desc$description_text[1])
+#v2 <- tokenize_words(dup_desc$description_text[2])
+#jaccard_similarity(v1, v2) # they are really similar
+
+# It is not clear, so I will just pick one
+desc <- desc[!duplicated(desc$patent_id),]
+```
+---->
+
+Combine description with varieties
+```{r}
+patents23 <- merge(patents23, desc, by = 'patent_id')
+```
+
+# 2. Get brief summary 
+
+Is there any mileage to be gained by looking at brief summaries?
+
+```{r}
+query_chunks <- list()
+start <- 1
+size <- 50
+n_iter <- ceiling(length(patents23$patent_id)/size)
+for(i in 1:n_iter){
+  if(i == n_iter){
+   query <- with_qfuns(eq(patent_id = patents23$patent_id[start:length(patents23$patent_id)]))
+  } else {
+    query <- with_qfuns(eq(patent_id = patents23$patent_id[start:(start+(size-1))]))
+  }
+  query <- toJSON(query, auto_unbox = TRUE)
+  fields <- '&f=["patent_id","summary_text"]'
+  url <- paste0('https://search.patentsview.org/api/v1/g_brf_sum_text/?q=',
+              query, fields)
+  response <- VERB("GET", url, 
+                 add_headers("X-Api-Key" = PATENTSVIEW_API_KEY), 
+                 encode = 'json')
+  response <- fromJSON(httr::content(response, "text")) 
+  print(paste("Iteration", i, "has", response$total_hits, "total hits"))
+  query_chunks[[i]] <- response$g_brf_sum_texts
+  start = start + size
+}
+
+brf_text <- data.table::rbindlist(query_chunks)
+# I don't know why some of the queries got more than 50 hits, but we have all of the descriptions we want
+table(duplicated(brf_text$patent_id))
+
+# It is not clear, so I will just pick one
+brf_text <- brf_text[!duplicated(brf_text$patent_id),]
+```
+
+Combine brief text with varieties
+```{r}
+patents23 <- merge(patents23, brf_text, by = 'patent_id')
+```
+
+# 3. Get claims
+
+We need to get the claims to identify varieties from methods
+
+```{r}
+# Write a query to get the claim for batches patent
+# Using batches because there seems to be a maximum query length
+# And with 1000 as max output, keep it small because many claims
+Sys.sleep(60)
+nresponse <- '&o={"size":1000}'
+query_batches <- list()
+start <- 1
+size <- 10 
+n_iter <- ceiling(nrow(patents23)/size)
+for(i in 1:n_iter){
+  if(i %in% seq(from = 45, to = n_iter, by = 45)) {Sys.sleep(60)} # Maximum queries per minute is 45
+  if(i == n_iter){
+   query <- with_qfuns(eq(patent_id = patents23$patent_id[start:nrow(patents23)]))
+  } else {
+   query <- with_qfuns(eq(patent_id = patents23$patent_id[start:(start+(size-1))]))
+  }
+  query <- toJSON(query, auto_unbox = TRUE)
+  fields <- '&f=["patent_id","claim_text"]'
+  url <- paste0('https://search.patentsview.org/api/v1/g_claim/?q=',
+              query, nresponse)
+  response <- VERB("GET", url, 
+                 add_headers("X-Api-Key" = PATENTSVIEW_API_KEY), 
+                 encode = 'json')
+  response <- fromJSON(httr::content(response, "text")) 
+  print(paste("Iteration", i, "has", response$total_hits, "total hits"))
+  query_batches[[i]] <- response$g_claims
+  start = start + size
+}
+
+claims <- data.table::rbindlist(query_batches)
+```
+
+# 4. Tag plant varieties using claims
+
+Look just at the first claim
+
+```{r}
+claims1 <- claims[str_detect(claims$claim_text, '^1\\.?\\s'),]
+claims1$claim_text <- trimws(str_remove(claims1$claim_text, '^1\\s\\.|^1\\.'))
+claims1 <- unique(claims1)
+table(duplicated(claims1$patent_id))
+```
+
+```{r}
+claims2 <- claims[str_detect(claims$claim_text, '^2\\.?\\s'),]
+claims2$claim_text <- trimws(str_remove(claims2$claim_text, '^2\\s\\.|^2\\.'))
+claims2 <- unique(claims2)
+table(duplicated(claims2$patent_id))
+```
+
+
+Now give the list of keywords to help identify variety from other things
+```{r}
+# Look only at the first 7 words
+claims1$first_seven_words <- word(claims1$claim_text, 1, 7)
+# And look for variety pattern
+claims1$variety_pattern <- str_detect(claims1$first_seven_words, '[Vv]ariety|[Cc]ultivar|\\b[Ll]ine|\\b[Pp]lants?\\b|\\b[Ss]eed|[Ww]heat grain')
+table(claims1$variety_pattern)
+specialized_varieties <- c('^Portulaca', 
+                           'A synthetic population of Medicago sativa plants',
+                           'A pouched tobacco product')
+claims1$variety_pattern <- ifelse(!is.na(claims1$first_seven_words) &
+                                    str_detect(claims1$first_seven_words, 
+                                      paste(specialized_varieties, collapse = "|")), T,
+                                      claims1$variety_pattern)
+
+claims1$method_pattern <- str_detect(claims1$first_seven_words, '[Mm]ethod|[Pp]rocess|[Gg]ene\\b|DNA|nucleic acid|expression cassette|A concentrate composition for regulating|[Cc]omposition and method')
+specialized_methods <-c("^A composition comprising methyl jasmonate",
+                        "^A longitudinally split immature tiller separated")
+claims1$method_pattern <- ifelse(!is.na(claims1$first_seven_words) &
+                                    str_detect(claims1$first_seven_words, 
+                                      paste(specialized_methods, collapse = "|")), T,
+                                      claims1$method_pattern)
+
+table(claims1$variety_pattern, claims1$method_pattern)
+claims1$first_seven_words[claims1$variety_pattern == F & claims1$method_pattern == F]
+claims1$first_seven_words[claims1$variety_pattern == T & claims1$method_pattern == T]
+
+# So varieties based on claims
+variety_ids_claims <- claims1$patent_id[claims1$variety_pattern == T & 
+                                  claims1$method_pattern == F]
+# And varieties from the CPC classes
+variety_ids_cpc <-patents23$patent_id[patents23$crop == 'method']
+variety_ids <- unique(c(variety_ids_claims, variety_ids_cpc))
+```
+
+So of those patents issued under A01H6, we can identify 769 (September24) now 784 (January25) varieties. But this is preliminary, we will use keras next to actually predict varieties
+```{r}
+## Add in claims
+patents23 <- merge(patents23, claims1[, c('patent_id', 'claim_text')],
+             by = 'patent_id')
+patents23$variety <- ifelse(patents23$patent_id %in% variety_ids,T, F)
+```
+
+```{r}
+patents23$type <- ifelse(str_detect(patents23$patent_title, "[In]bred"), "inbred",
+                    ifelse(str_detect(patents23$patent_title, "[Hh]ybrid"), "hybrd", NA))
+patents23$type <- ifelse(is.na(patents23$type) &
+                           str_detect(patents23$claim_text, "[In]bred"), "inbred",
+                    ifelse(is.na(patents23$type) &
+                             str_detect(patents23$claim_text, "[Hh]ybrid"), "hybrd",
+                           patents23$type))
+table(patents23$type)
+table(is.na(patents23$type))
+
+colnames(patents23)[15] <- "claim1_text"
+patents23 <- left_join(patents23, claims2[, c('patent_id', 'claim_text')],
+             by = 'patent_id')
+colnames(patents23)[18] <- "claim2_text"
+patents23$type <- ifelse(!is.na(patents23$type) &
+                           str_detect(patents23$claim2_text, "[In]bred"), "inbred",
+                    ifelse(!is.na(patents23$type) &
+                             str_detect(patents23$claim2_text, "[Hh]ybrid"), "hybrd",
+                           patents23$type))
+table(patents23$type)
+table(is.na(patents23$type))
+patents23$type <- ifelse(is.na(patents23$type), "Not yet known", patents23$type)
+
+saveRDS(patents23, 'data/futility/patents23.RDS')
+```
+
+

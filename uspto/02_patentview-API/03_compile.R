@@ -29,6 +29,18 @@ uspto <- left_join(uspto, bins)
 patent_citations <- readRDS('~/OneDrive - University of Exeter/data/plant_ip/data_clean/uspto/uspto_patent_citations_compiled.RDS')
 uspto <- left_join(uspto, patent_citations)
 
+## NEED TO EDIT, GOT THIS FROM PATENT BARGAIN
+library(dplyr)
+df <- readRDS(paste0(DATA_DIR, 'patent_bargain/df_00.RDS'))
+df <- df[df$variety == T, c('patent_id', 'application_id', 'filing_date', 'patent_date',
+                            'patent_title', 'claim1_text', 'all_claims')]
+df$application_id = stringr::str_remove(df$application_id, "\\/")
+family_df <- readRDS(paste0(DATA_DIR, 'patent_bargain/continuity_families.RDS'))
+
+df <- left_join(df, family_df)
+#saveRDS(df, paste0(DATA_DIR, 'patent_bargain/df_02.RDS'))
+
+
 saveRDS(uspto, '~/OneDrive - University of Exeter/data/plant_ip/data_clean/uspto/uspto_compiled_clean.RDS')
 
 ## just a quick look at the bins

@@ -13,10 +13,7 @@ edible <- readRDS(paste0(DATA_DIR, 'data_raw/uspto/historic/historic_crop_list.R
 # To get all reported:
 # Favorable words: (156) fruit|PLT/(152) nut
 # Sort by patent number!
-man <- read.csv("uspto/manual_data/manual_pp_copy_paste.csv", header = F)
-# then I had manually compared the manual list to the list from above and grabbed these
-missing <- read.csv("uspto/manual_data/manual_pp_copy_paste_missing.csv", header = F)
-man <- rbind(man, missing)
+man <- read.csv("manual_data/historic_plant_patents/manual_pp_copy_paste.csv", header = F)
 rows <- seq(1, nrow(man), by = 5)
 df <- data.frame("id" = man$V1[rows],
                  "issue_date" = man$V1[rows+1],
@@ -35,7 +32,7 @@ df_crop <- df[df$id %in% edible$id,]
 # Reading in data from the us patent classification used here
 # https://www.uspto.gov/web/patents/classification/uspcplt/defsplt.htm#CPLTS258000
 # I manually created this
-upsc <- read.csv("data_indices/uspc_patent_codes.csv")
+upsc <- read.csv("manual_data/lookup_tables/historic_uspc_patent_codes.csv")
 df_crop$uspc <- as.numeric(str_extract(df_crop$class, '(?<=uspc\\: PLT\\/)\\d{3}'))
 upsc_sp <- upsc[is.na(upsc$generic),]
 df_crop <- left_join(df_crop, upsc_sp, by = c("uspc" = "code"))
@@ -84,7 +81,7 @@ df_crop$crop_name <- tools::toTitleCase(df_crop$crop_name)
 df_crop <- select(df_crop, -c(generic, ornamental))
 
 # Join with crop list
-crops <- read.csv("data_indices/crop.csv")
+crops <- read.csv("data_indices/fao_index1.csv")
 df_crop$crop_name[df_crop$crop_name == "Pomengranate"] <- "Pomegranate"
 df_crop <- left_join(df_crop, crops, by = c("crop_name" = "crop_name_common"))
 

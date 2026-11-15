@@ -1,10 +1,10 @@
 source('00_config.R')
 library(dplyr)
 # Download USPTO PDFs ----
-uspto <- readRDS(paste0(DATA_DIR, 'plant_ip/data_raw/uspto/uspto_raw.RDS')) |> 
+uspto <- readRDS(paste0(DATA_DIR, 'data_raw/uspto/uspto_raw.RDS')) |> 
   filter(patent_type == 'utility')
 uspto <- uspto['patent_id']
-dest_dir <- paste0(DATA_DIR, '~/Dropbox/plant_ip/data_raw/uspto/uspto_pdfs/')
+dest_dir <- paste0(DATA_DIR, 'data_raw/uspto/uspto_pdfs/')
 
 # this needs to be refreshed, go to basic patent search, open a pdf, then grab the token from the URL
 # https://ppubs.uspto.gov/basic/

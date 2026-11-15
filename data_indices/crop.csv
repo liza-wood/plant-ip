@@ -1,0 +1,417 @@
+crop_name_common,crop_name_scientific,ip_name,fao_class1,fao_class2,ornamental,orn_use,links,family,genus,notes
+Canaan Fir,Abies balsamea var. phanerolepis,NA,NA,NA,T,tree,NA,NA,NA,NA
+Freeman maple,Acer freemanii,NA,NA,NA,T,tree,NA,NA,NA,NA
+Red maple,Acer rubrum,NA,NA,NA,T,tree,NA,NA,NA,NA
+Creeping bentgrass,Agrostis stolonifera,BENTGRASS,NA,NA,T,turfgrass,http://ipm.ucanr.edu/TOOLS/TURF/TURFSPECIES/creepbent.html,NA,NA,NA
+Silktree,Albizia julibrissin,NA,NA,NA,T,tree,NA,NA,NA,NA
+Onion,Allium cepa,NA,veg_melon,root_bulb_tuber,F,NA,NA,NA,NA,NA
+Lily of the Incas,Alstroemeriaceae,Alstroemeria,NA,NA,T,flower,NA,NA,NA,NA
+Peanut,Arachis hypogaea,NA,oilseeds,groundnuts,F,NA,NA,NA,NA,NA
+Black chokeberry,Aronia melanocarpa,Aronia,NA,NA,T,shrub,https://extension.umn.edu/trees-and-shrubs/black-chokeberry,NA,NA,NA
+Chickpea milkvetch,Astragalus cicer,NA,grasses_fodder,perennial,F,NA,NA,NA,NA,NA
+Nude oats,Avena nuda,NA,cereals,oats,F,NA,NA,NA,NA,NA
+Oat,Avena sativa,NA,cereals,oats,F,NA,NA,NA,NA,NA
+Japanese barberry,Berberis thunbergii,Berberis,NA,NA,T,shrub,https://www.mda.state.mn.us/plants/pestmanagement/weedcontrol/noxiouslist/japanesebarberry,NA,NA,NA
+Cabbage,Brassica oleracea var.,NA,veg_melon,leafy_stem,F,NA,NA,NA,NA,NA
+Meadow Bromegrass,Bromus biebersteinii,"BROME, MEADOW",grasses_fodder,annual,F,NA,https://www.nrcs.usda.gov/Internet/FSE_PLANTMATERIALS/publications/idpmcpg11459.pdf,NA,NA,NA
+Butterfly bush,Buddleja davidii,Buddleja|Buddleia,NA,NA,T,flower,NA,NA,NA,NA
+Prayer plant,Calathea,NA,NA,NA,T,houseplant,NA,NA,NA,NA
+Beautyberry,Callicarpa,NA,NA,NA,T,shrub,NA,NA,NA,NA
+Chinese Aster,Callistephus chinensis (L) Nees,"Aster, China",NA,NA,T,tree,NA,NA,NA,NA
+Sweetshrub,Calycanthus x,Calycanthus,NA,NA,T,shrub,NA,NA,NA,NA
+Camelina,Camelina sativa,NA,oilseeds,other,F,NA,https://en.wikipedia.org/wiki/Camelina_sativa,NA,NA,NA
+Indian shot,Canna indica,NA,NA,NA,T,flower,NA,NA,NA,NA
+Hornbean,Caprinus,NA,NA,NA,T,tree,NA,NA,NA,NA
+Sweet and chili pepper,Capsicum annuum,NA,spice_crops,spice,F,NA,NA,NA,NA,NA
+Habanero,Capsicum chinense,NA,spice_crops,spice,F,NA,NA,NA,NA,NA
+Papaya,Carica papaya,NA,fruits_nuts,tropical,F,NA,NA,NA,NA,NA
+Safflower,Carthamus tinctorius,NA,oilseeds,other,F,NA,NA,NA,NA,NA
+Eastern redbud,Cercis canadensis,Cercis,NA,NA,T,tree,NA,NA,NA,NA
+Flowering Quince,Chaenomeles speciosa,NA,NA,NA,T,shrub,NA,NA,NA,NA
+Japanese quince,Chaenomeles japonica,NA,NA,NA,T,shrub,NA,NA,NA,NA
+Chrysanthemum,Chrysanthemum,Pyrethrum,NA,NA,T,flower,NA,NA,NA,NA
+Summersweet,Clethra alnifolia,NA,NA,NA,T,shrub,NA,NA,NA,NA
+Taro,Colocasia esculenta,NA,veg_melon,root_bulb_tuber,F,NA,NA,NA,NA,NA
+Sweet fern,Comptonia peregrina,NA,NA,NA,T,shrub,NA,Myricaceae,NA,NA
+Cucumber,Cucumis sativus L.,NA,veg_melon,fruitbearing,F,NA,NA,NA,NA,NA
+Dogwood evergreen,Cornus capitata,NA,NA,NA,T,tree,NA,NA,NA,NA
+Smokebush,Continus coggygria,NA,NA,NA,T,shrub,NA,NA,NA,NA
+Dogwood,Cornus,NA,NA,NA,T,tree,NA,NA,NA,NA
+Hazelnut,Corylus avellana,Corylus,fruits_nuts,nuts,F,NA,NA,NA,NA,NA
+Cotoneaster,Cotoneaster √ó suecicus,NA,NA,NA,T,shrub,NA,NA,NA,NA
+Melon,Cucumis melo,NA,veg_melon,fruitbearing,F,NA,NA,NA,NA,NA
+Squash maxima,Cucurbita maxima,NA,veg_melon,fruitbearing,F,NA,NA,NA,NA,NA
+Bermuda grass,Cynodon dactylon,BERMUDAGRASS,NA,NA,T,turfgrass,NA,NA,NA,NA
+Bermuda grass hybrid,Cynodon transvaalensis x C. dactylon,NA,NA,NA,T,turfgrass,NA,NA,NA,NA
+Carrot,Daucus sativus,NA,veg_melon,root_bulb_tuber,F,NA,NA,NA,NA,NA
+Illinois Bundleflower,Desmanthus illinoensis,NA,grasses_fodder,perennial,F,NA,NA,NA,NA,NA
+Bundleflower,Desmanthus subulatus,NA,grasses_fodder,perennial,F,NA,NA,NA,NA,NA
+Prostrate Bundleflower,Desmanthus virgatus,NA,grasses_fodder,perennial,F,NA,NA,NA,NA,NA
+Deutzia,Deutzia,NA,NA,NA,T,shrub,NA,NA,NA,NA
+Quackgrass,Elymus repens,NA,grasses_fodder,perennial,F,NA,https://turf.purdue.edu/quackgrass/,NA,NA,NA
+Teff,Eragrostis tef,NA,cereals,other,F,NA,NA,NA,NA,NA
+Bay Cherry,Eugenia reinwardtiana,NA,NA,NA,T,shrub,NA,NA,NA,NA
+Pearlbush,Exochorda x,NA,NA,NA,T,shrub,NA,NA,NA,NA
+Tall fescue,Festuca arundinacea,FESCUE,NA,NA,T,lawngrass,https://www.pennington.com/all-products/grass-seed/resources/all-you-need-to-know-about-tall-fescue,NA,NA,NA
+Fig,Ficus carica,NA,fruits_nuts,tropical,F,NA,NA,NA,NA,NA
+Strawberry,Fragaria x ananassa,Fragaria,fruits_nuts,berries,F,NA,NA,NA,NA,NA
+Gerbera Daisy,Gerbera jamesonii,NA,NA,NA,T,flower,NA,NA,NA,NA
+Soybean,Glycine max,NA,oilseeds,soya,F,NA,NA,NA,NA,NA
+Cotton,Gossypium hirsutum,NA,non_food,fibre,F,NA,NA,NA,NA,NA
+Sneezeweed,Helenium amarum,NA,NA,NA,T,flower,NA,NA,NA,NA
+Hibiscus,Hibiscus moscheutos,NA,NA,NA,T,flower,NA,NA,NA,NA
+Barley,Hordeum vulgare,NA,cereals,barley,F,NA,NA,NA,NA,NA
+Hydrangea,Hydrangea arborescens,NA,NA,NA,T,flower,NA,NA,NA,NA
+St. John's Wort,Hypericum calyciunum,Hypericum,medicinal,medicinal,F,NA,NA,NA,NA,NA
+Scorpio Anise,Illicium,NA,NA,NA,T,shrub,NA,NA,NA,NA
+Sweet potato,Ipomoea batatas,Sweetpotato,root_tuber,sweet_potato,F,NA,NA,NA,NA,NA
+Walnut,Juglans regia,NA,fruits_nuts,nuts,F,NA,NA,NA,NA,NA
+Lablab,Lablab purpureus,NA,leguminous,other,F,NA,NA,NA,NA,NA
+Crape myrtle,Lagerstroemia,Crapemyrtle,NA,NA,T,tree,NA,NA,NA,NA
+Leadtree,Leucaena leucocephala,NA,NA,NA,T,tree,NA,NA,NA,NA
+Pincushions,Leucospermum,NA,NA,NA,T,shrub,NA,NA,NA,NA
+Privet,Ligustrum x vicaryi,Ligustrum,NA,NA,T,shrub,NA,NA,NA,NA
+Meadowfoam,Limnanthes alba,NA,oilseeds,other,F,NA,https://www.agmrc.org/commodities-products/biomass/meadowfoam,NA,NA,NA
+Annual Ryegrass,Lolium multiflorum,NA,grasses_fodder,annual,F,NA,NA,NA,NA,NA
+Perrenial Ryegrass,Lolium perenne,NA,grasses_fodder,perennial,F,NA,NA,NA,NA,NA
+Fly honeysuckle,Lonicera caerulea,Abelia,NA,NA,T,shrub,NA,NA,NA,NA
+Birdsfoot Trefoil,Lotus corniculatus,"TREFOIL, BIRDSFOOT",grasses_fodder,perennial,F,NA,https://extension.psu.edu/birdsfoot-trefoil,Fabaceae,NA,NA
+Bluebonnet,Lupinus Havardii,NA,NA,NA,T,flower,NA,NA,NA,NA
+Amur maackia,Maackia amurensis,NA,NA,NA,T,tree,NA,NA,NA,NA
+Apple,Malus domestica,Harry Black Gala,fruits_nuts,pome_stone,F,NA,NA,NA,NA,NA
+Medic,Medicago lupulina,NA,grasses_fodder,annual,F,NA,NA,NA,NA,NA
+Bur clover,Medicago polymorpha,NA,grasses_fodder,annual,F,NA,NA,NA,NA,NA
+Alfalfa,Medicago sativa,NA,grasses_fodder,perennial,F,NA,NA,NA,NA,NA
+White sweetclover,Melilotus albus Medik.,NA,grasses_fodder,annual,F,NA,NA,NA,NA,NA
+Elephant grass,Miscanthus x gianteus,NA,NA,NA,T,grass,NA,NA,NA,NA
+Sweetgale,Myrica gale,NA,NA,NA,T,shrub,NA,NA,NA,NA
+Tobacco,Nicotiana tabacum,NA,non_food,tobacco,F,NA,NA,NA,NA,NA
+Chilean Bell Flower,Nolana paradoxa,Nolana,NA,NA,T,flower,NA,NA,NA,NA
+Beach evening primrose,Oenothera drummondii,NA,NA,NA,T,shrub,NA,NA,NA,NA
+Rice,Oryza sativa,NA,cereals,rice,F,NA,NA,NA,NA,NA
+Switchgrass,Panicum virgatum,Panicum,grasses_fodder,perennial,F,NA,NA,NA,NA,NA
+Crowngrass,Paspalum vaginatum,NA,NA,NA,T,grass,NA,NA,NA,NA
+Parnsip,Pastinaca sativa,PARSNIP,veg_melon,root_bulb_tuber,F,NA,NA,NA,NA,NA
+Pearl millet,Pennisetum glaucum,MILLET,cereals,millets,F,NA,NA,NA,NA,NA
+Dry bean,Phaseolus vulgaris,FIELD BEAN,leguminous,beans,F,NA,NA,NA,NA,NA
+Adzuki bean,Vigna angularis,"Bean, Adzuki",leguminous,beans,F,NA,NA,NA,NA,NA
+Timothy grass,Phleum pratense,NA,grasses_fodder,perennial,F,NA,NA,NA,NA,NA
+Common ninebark,Physocarpus opulifolius,Physocarpus,NA,NA,T,shrub,NA,NA,NA,NA
+Pistachio,Pistacia vera,NA,fruits_nuts,nuts,F,NA,NA,NA,NA,NA
+Pea,Pisum sativum,NA,leguminous,peas,F,NA,NA,NA,NA,NA
+Annual bluegrass,Poa annua,NA,NA,NA,T,grass,NA,NA,NA,NA
+Kentucky Bluegrass,Poa pratensis,Bluegrass,NA,NA,T,grass,NA,NA,NA,NA
+Almond,Prunus amygdalus,NA,fruits_nuts,nuts,F,NA,NA,NA,NA,NA
+Apricot,Prunus armeniaca,NA,fruits_nuts,pome_stone,F,NA,NA,NA,NA,NA
+Cherry (sour),Prunus cerasus,NA,fruits_nuts,pome_stone,F,NA,NA,NA,NA,NA
+Cherry (ornamental),Prunus,NA,NA,NA,T,tree,NA,NA,NA,NA
+Prune Plum,Prunus domestica,Plum|prune,fruits_nuts,pome_stone,F,NA,NA,NA,NA,NA
+Weaping plum,Prunus cerasifera,NA,fruits_nuts,pome_stone,F,NA,NA,NA,NA,NA
+Peach,Prunus persica,NA,fruits_nuts,pome_stone,F,NA,NA,NA,NA,NA
+Nectarine,Prunus persica var. nucipersica,NA,fruits_nuts,pome_stone,F,NA,NA,NA,NA,NA
+Sand cherry,Prunus pumila,NA,NA,NA,T,tree,NA,NA,NA,NA
+Sand cherry hybrid,Prunus x cistena,NA,NA,NA,T,tree,NA,NA,NA,NA
+Pear (ornamental),Pyrus,NA,NA,NA,T,tree,NA,NA,NA,NA
+Flowering Pear,Pyrus calleryana,NA,fruits_nuts,pome_stone,F,NA,NA,NA,NA,NA
+Pear,Pyrus communis,NA,fruits_nuts,pome_stone,F,NA,NA,NA,NA,NA
+Oak Tree,Quercus bicolor,NA,NA,NA,T,tree,NA,NA,NA,NA
+Rhododendron,Rhododendron,Azalea,NA,NA,T,shrub,NA,NA,NA,NA
+Flowering Currant,Ribes sanguineum,NA,medicinal,medicinal,F,NA,NA,NA,NA,NA
+Rose,Rosa,NA,NA,NA,T,flower,NA,NA,NA,NA
+Brambleberry,Rubus,NA,fruits_nuts,berries,F,NA,NA,NA,NA,NA
+Blackberry,Rubus fruticosus,NA,fruits_nuts,berries,F,NA,NA,NA,NA,NA
+Red raspberry,Rubus idaeus,Raspberry,fruits_nuts,berries,F,NA,NA,NA,NA,NA
+Black raspberry,Rubus occidentalis,NA,fruits_nuts,berries,F,NA,NA,NA,NA,NA
+Raspberry,Rubus,NA,fruits_nuts,berries,F,NA,NA,NA,NA,NA
+Little bluestem,Schizachyrium scoparium,Schizachyrium,NA,NA,T,grass,NA,NA,NA,NA
+Rye,Secale cereale,NA,cereals,rye,F,NA,NA,NA,NA,NA
+Tomato,Solanum lycopersicum,NA,veg_melon,fruitbearing,F,NA,NA,NA,NA,NA
+Potato,Solanum tuberosum,NA,root_tuber,potato,F,NA,NA,NA,NA,NA
+Mountain Ash,Sorbus aucuparia,NA,NA,NA,T,tree,NA,NA,NA,NA
+Indian grass,Sorghastrum nutans,NA,NA,NA,T,grass,NA,NA,NA,NA
+Sorghum,Sorghum bicolor,NA,cereals,sorghum,F,NA,NA,NA,NA,NA
+Smooth cordgrass,Spartina alterniflora,NA,NA,NA,T,grass,NA,NA,NA,NA
+Prairie cord grass,Spartina pectinata,NA,NA,NA,T,grass,NA,NA,NA,NA
+Spiraea,Spiraea japonica,NA,NA,NA,T,shrub,NA,NA,NA,NA
+St. Augustine grass,Stenotaphrum secundatum,St. Augustinegrass,NA,NA,T,grass,NA,NA,NA,NA
+Stevia,Stevia rebaudiana,NA,sugar_crops,other_sugarcrops,F,NA,NA,NA,NA,NA
+Marigold,Tagetes patula L,NA,NA,NA,T,flower,NA,NA,NA,NA
+Dandelion,Taraxacum kok-saghyz,NA,medicinal,medicinal,F,NA,NA,NA,NA,NA
+Field pennycress,Thlaspe arvense,NA,grasses_fodder,annual,F,NA,NA,NA,NA,NA
+Eastern White Cedar,Thuja occidentalis,NA,NA,NA,T,tree,NA,NA,NA,NA
+Clover,Trifolium ambiguum,NA,grasses_fodder,perennial,F,NA,NA,NA,NA,NA
+Clover (ladino),Trifolium repens,NA,grasses_fodder,perennial,F,NA,NA,NA,NA,NA
+Arrowleaf Clover,Trifolium vesiculosum,NA,grasses_fodder,annual,F,NA,NA,NA,NA,NA
+Wheat,Triticum aestivum,NA,cereals,wheat,F,NA,NA,NA,NA,NA
+Durum wheat,Triticum durum,NA,cereals,wheat,F,NA,NA,NA,NA,NA
+American elm,Ulmus americana,NA,NA,NA,T,tree,NA,NA,NA,NA
+Sea oats,Uniola paniculata,NA,NA,NA,T,grass,NA,NA,NA,NA
+Blueberry,Vaccinium corymbosum,NA,fruits_nuts,berries,F,NA,NA,NA,NA,NA
+Citrus Cultivars,Citrus,NA,fruits_nuts,citrus,F,NA,NA,NA,NA,NA
+Witherod Viburnum,Viburnum cassinoides,NA,NA,NA,T,shrub,NA,NA,NA,NA
+Faba bean,Vicia faba,NA,leguminous,broad_bean,F,NA,NA,NA,NA,NA
+Hairy Vetch,Vicia villosa,"VETCH, HAIRY",grasses_fodder,annual,F,NA,NA,NA,NA,NA
+Black-eyed pea,Vigna unguiculata,Cowpea,leguminous,cow_pea,F,NA,NA,NA,NA,NA
+Grape (riparia),Vitis riparia,NA,fruits_nuts,grapes,F,NA,NA,NA,NA,NA
+Grape (rufotomentosa),Vitis rufotomentosa,NA,fruits_nuts,grapes,F,NA,NA,NA,NA,NA
+Grape (rupestris),Vitis rupestris,NA,fruits_nuts,grapes,F,NA,NA,NA,NA,NA
+Grape (vinifera),Vitis vinifera,NA,fruits_nuts,grapes,F,NA,NA,NA,NA,NA
+Grape,Vitis,Grapevine,fruits_nuts,grapes,F,NA,NA,NA,NA,NA
+Kentucky Wisteria,Wisteria macrostachya,NA,NA,NA,T,vine,NA,NA,NA,NA
+Corn,Zea maize,Maize|Zea mays,cereals,maize,F,NA,NA,NA,NA,NA
+Lawngrass,Zoysia,Zoysiagrass,NA,NA,T,grass,NA,NA,NA,NA
+Berries,NA,NA,fruits_nuts,berries,F,NA,NA,NA,NA,NA
+Southern Magnolia,Magnolia grandiflora,Magnolia,NA,NA,T,tree,NA,NA,NA,NA
+Mahonia,Mahonia aquifolium,NA,NA,NA,T,shrub,NA,NA,NA,NA
+Miscanthus,Miscanthus sinensis,NA,NA,NA,T,grass,NA,NA,NA,NA
+Pyracomeles,Pyracomeles vilmorinii,NA,NA,NA,T,tree,NA,NA,NA,NA
+Viburnum,Viburnum,NA,NA,NA,T,shrub,NA,NA,NA,NA
+Weigela,Weigela,NA,NA,NA,T,shrub,NA,NA,NA,NA
+Winterberry holly,Ilex verticillata,Ilex plant,NA,NA,T,shrub,NA,NA,NA,NA
+Radish (fodder),Raphanus sativus,"RADISH, FODDER",grasses_fodder,NA,F,NA,NA,NA,NA,NA
+India mustard,Brassica juncea,"MUSTARD, INDIA",oilseeds,other,F,NA,NA,NA,NA,NA
+Cuphea,Cuphea,CUPHEA,NA,NA,T,shrub,NA,NA,NA,NA
+Plantain,Musa sapientum,PLANTAIN,fruits_nuts,tropical,F,NA,NA,NA,NA,NA
+Kale,Brassica oleracea var. acephala,KALE,veg_melon,leafy_stem,F,NA,NA,NA,NA,NA
+Pepper,Capsicum annuum,PEPPER,veg_melon,fruitbearing,F,NA,NA,NA,NA,NA
+Smooth brome,Bromus,"BROME, SMOOTH|BROMEGRASS, SMOOTH|BROME, SHORT",NA,NA,T,grass,NA,NA,NA,NA
+Oregano,Origanum vulgare,OREGANO,spice_crops,aromatic,F,NA,NA,NA,NA,NA
+Exacum,Exacum affine,EXACUM,NA,NA,T,flower,NA,NA,NA,NA
+Baby's breath,Gypsophila,BABY'S BREATH,NA,NA,T,flower,NA,NA,NA,NA
+Sage,Salvia,SALVIA,spice_crops,aromatic,F,NA,NA,NA,NA,NA
+Coreopsis,Coreopsis,COREOPSIS,NA,NA,T,flower,NA,NA,NA,NA
+Chia,Salvia hispanica,CHIA,spice_crops,seed,F,NA,NA,NA,NA,NA
+Endive,Cichorium endivia,ENDIVE,veg_melon,leafy_stem,F,NA,NA,NA,NA,NA
+Turnip,Brassica rapa,TURNIP,veg_melon,root_bulb_tuber,F,NA,NA,NA,NA,NA
+Buffalo grass,NA,BUFFALOGRASS,NA,NA,T,grass,NA,NA,NA,NA
+Beet,Beta vulgaris,BEET,sugar_crops,sugar_beet,F,NA,NA,NA,NA,NA
+Guayule,Parthenium argentatum,GUAYULE,non_food,guayule,F,NA,NA,NA,NA,NA
+Bellflower,Campanula,CAMPANULA,NA,NA,T,flower,NA,NA,NA,NA
+Calla lily,Zantedeschia,CALLA LILY,NA,NA,T,flower,NA,NA,NA,NA
+Parsley,Petroselinum crispum,PARSLEY,spice_crops,aromatic,F,NA,NA,NA,NA,NA
+Dichondra,Dichondra,DICHONDRA,grasses_fodder,perennial,F,NA,NA,NA,NA,NA
+Radish,Raphanus sativus,RADISH,veg_melon,root_bulb_tuber,F,NA,NA,NA,NA,NA
+Saltmarsh grass,Spartina alterniflora,SALTMARSH GRASS,NA,NA,T,grass,NA,NA,NA,NA
+Sunn hemp,Crotalaria juncea,SUNN HEMP,grasses_fodder,annual,F,NA,NA,NA,NA,NA
+Sunflower,Helianthus annuus,SUNFLOWER,oilseeds,other,F,NA,NA,NA,NA,NA
+Celery,Apium graveolens,CELERY,veg_melon,leafy_stem,F,NA,NA,NA,NA,NA
+Swiss chard,Beta vulgaris,SWISS CHARD,veg_melon,leafy_stem,F,NA,NA,NA,NA,NA
+Castor bean,Ricinus communis,CASTORBEAN,oilseeds,other,F,NA,NA,NA,NA,NA
+Brachiaria,Brachiaria mutica,BRACHIARIAX,grasses_fodder,perennial,F,NA,NA,NA,NA,NA
+Basil,Ocimum basilicum,BASIL,spice_crops,aromatic,F,NA,NA,NA,NA,NA
+Coleus,Coleus,COLEUS,NA,NA,T,shrub,NA,NA,NA,NA
+Forget-me-not,Myosotis scorpioides,FORGET-ME-NOT,NA,NA,T,flower,NA,NA,NA,NA
+Bahiagrass,Paspalum notatum,BAHIAGRASS,grasses_fodder,perennial,F,NA,NA,NA,NA,NA
+Burnet,Sanguisorba,"BURNET, LITTLE",NA,NA,T,flower,NA,NA,NA,NA
+Rescuegrass,Bromus catharticus,RESCUEGRASS,grasses_fodder,perennial,F,NA,NA,NA,NA,NA
+Twinspur,Diascia,TWINSPUR,NA,NA,T,flower,NA,NA,NA,NA
+Lobelia,Lobelia,"LOBELIA, ANNUAL",NA,NA,T,flower,NA,NA,NA,NA
+Wallflower,Erysimum,WALLFLOWER,NA,NA,T,flower,NA,NA,NA,NA
+Chicory,Cichorium intybus,CHICORY,veg_melon,leafy_stem,F,NA,NA,NA,NA,NA
+Big bluestem,Andropogon gerardi,BIG BLUESTEM,grasses_fodder,perennial,F,NA,NA,NA,NA,NA
+Cauliflower,Brassica oleracea,CAULIFLOWER,veg_melon,leafy_stem,F,NA,NA,NA,NA,NA
+Eastern gamagrass,Tripsacum dactyloides,"GAMAGRASS, EASTERN",grasses_fodder,perennial,F,NA,NA,NA,NA,NA
+Thistle,Thsitle unsure,THISTLE,NA,NA,T,flower,?,NA,NA,NA
+Rough bluegrass,Poa trivialis,ROUGH BLUEGRASS,NA,NA,T,grass,NA,NA,NA,NA
+Coriander,Coriandrum sativum,CORIANDER,spice_crops,aromatic,F,NA,NA,NA,NA,NA
+Guar,Cyamopsis tetragonoloba,GUAR,leguminous,other,F,NA,NA,NA,NA,NA
+Crested hair-grass,Koeleria macrantha,"HAIR-GRASS, CRESTED",grasses_fodder,perennial,F,NA,NA,NA,NA,NA
+Tufted hairgrass,Deschampsia cespitosa,TUFTED HAIRGRASS,NA,NA,T,grass,NA,NA,NA,NA
+Celosia,Celosia,COCKSCOMB,NA,NA,T,ornamental,?,NA,NA,NA
+Rapeseed,Brassica napus,RAPE|CANOLA,oilseeds,other,F,NA,NA,NA,NA,NA
+Scarlet Sage,Salvia coccinea,"SAGE, SCARLET",NA,NA,T,flower,NA,NA,NA,NA
+Blackfoot daisy,Melampodium leucanthum,"DAISY, BLACKFOOT",NA,NA,T,flower,NA,NA,NA,NA
+Ashitaba,Angelica keiskei,ASHITABA,spice_crops,aromatic,F,NA,NA,NA,NA,NA
+Crested dogtail,Cynosurus cristatus,"DOGSTAIL, CRESTED",grasses_fodder,perennial,F,NA,NA,NA,NA,NA
+Chickling vetch,Lathyrus sativus,"VETCH, CHICKLING",leguminous,other,F,NA,NA,NA,NA,NA
+Buffel grass,Cenchrus ciliaris,BUFFELGRASS,NA,NA,T,grass,NA,NA,NA,NA
+Kikuyu grass,Cenchrus clandestinus,KIKUYU GRASS,NA,NA,T,grass,NA,NA,NA,NA
+Squash pepo,Cucurbita pepo,PUMPKIN,veg_melon,fruitbearing,F,NA,NA,NA,NA,NA
+Manna grass,Glyceria,MANNA GRASS,NA,NA,T,grass,NA,NA,NA,NA
+English Daisy,Bellis perennis,"DAISY, ENGLISH",NA,NA,T,flower,NA,NA,NA,NA
+Centipedegrass,Eremochloa ophiuroides,CENTIPEDEGRASS,NA,NA,T,grass,NA,NA,NA,NA
+Alkali grass,Puccinellia,ALKALIGRASS,NA,NA,T,grass,NA,NA,NA,NA
+Lupin,Lupinus,LUPIN,NA,NA,T,flower,NA,NA,NA,NA
+Broccoli raab,Brassica ruvo,BROCCOLI RAAB,veg_melon,leafy_stem,F,NA,NA,NA,NA,NA
+Atratum,Paspalum atratum,ATRAPASPALUM,grasses_fodder,perennial,F,NA,NA,NA,NA,NA
+Blue throatwart,Trachelium caeruleum,TRACHELIUM,NA,NA,T,flower,NA,NA,NA,NA
+Squash,Cucurbita maxima,SQUASH,veg_melon,fruitbearing,F,NA,NA,NA,NA,NA
+Chilean brome,Bromus berterianus,"BROME, CHILEAN",NA,NA,T,grass,NA,NA,NA,NA
+Cup flower,Nierembergia,NIEREMBERGIA,NA,NA,T,flower,NA,NA,NA,NA
+Chinese lespedeza,Lespedeza cuneata,"LESPEDEZA, CHINESE",NA,NA,T,grass,NA,NA,NA,NA
+Pak-choi,Brassica rapa subsp. chinensis,PAK-CHOI,veg_melon,leafy_stem,F,NA,NA,NA,NA,NA
+Lespedeza striata,Lespedeza striata,"LESPEDEZA, STRIATE",grasses_fodder,annual,F,NA,NA,NA,NA,NA
+Fennel,Foeniculum vulgare,FENNEL,spice_crops,aromatic,F,NA,NA,NA,NA,NA
+Delphinium,Delphinium,DELPHINIUM,NA,NA,T,flower,NA,NA,NA,NA
+Hardin grass,Phalaris aquatica,HARDINGGRASS,grasses_fodder,perennial,F,NA,NA,NA,NA,NA
+Steirodiscus,Steirodiscus,STEIRODISCUS,NA,NA,T,flower,NA,NA,NA,NA
+Flaccid grass,Pennisetum flaccidum,FLACCID GRASS,NA,NA,T,grass,NA,NA,NA,NA
+Gazania,Gazania,GAZANIA,NA,NA,T,flower,NA,NA,NA,NA
+Okra,Abelmoschus esculentus,OKRA,veg_melon,leafy_stem,F,NA,NA,NA,NA,NA
+Spruce,Picea,SPRUCE,NA,NA,T,tree,NA,NA,NA,NA
+Meadow Fescue,Festuca pratensis,"FESCUE, MEADOW",grasses_fodder,perennial,F,NA,NA,NA,NA,NA
+Laurisagrass,Laurisagrass,LAURISAGRASS,grasses_fodder,NA,F,NA,NA,NA,NA,NA
+Kochia,Bassia scoparia,KOCHIA,NA,NA,T,shrub,NA,NA,NA,NA
+Kleingrass,Panicum coloratum,KLEINGRASS,grasses_fodder,perennial,F,NA,NA,NA,NA,NA
+Cosmos,Cosmos,COSMOS,NA,NA,T,flower,NA,NA,NA,NA
+Caper spurge,Euphorbia lathyris,CAPER SPURGE,medicinal,medicinal,F,NA,NA,NA,NA,NA
+Sainfoin,Onobrychis,SAINFOIN,grasses_fodder,perennial,F,NA,NA,NA,NA,NA
+Polar grass,Arctagrostis latifolia,POLAR GRASS,NA,NA,T,grass,?,NA,NA,NA
+Nasturtium,Tropaeolum,NASTURTIUM,NA,NA,T,flower,NA,NA,NA,NA
+Agrotricum,Agrotricum,AGROTRICUM,grasses_fodder,perennial,F,NA,NA,NA,NA,NA
+California poppy,Eschscholzia californica,"POPPY, CALIFORNIA",NA,NA,T,flower,NA,NA,NA,NA
+Weeping lovegrass,Eragrostis curvula,"LOVEGRASS, WEEPING",grasses_fodder,perennial,F,NA,NA,NA,NA,NA
+Snapdragon,Antirrhinum,SNAPDRAGON,NA,NA,T,flower,NA,NA,NA,NA
+Timothy grass,Phleum pratense,TIMOTHY,grasses_fodder,perennial,F,NA,NA,NA,NA,NA
+Lettuce,Lactuca sativa,LETTUCE,veg_melon,leafy_stem,F,NA,NA,NA,NA,NA
+Triticale,Triticum x Secale,TRITICALE,cereals,other,F,NA,NA,NA,NA,NA
+Lima bean,Phaseolus lunatus,LIMA BEAN,leguminous,other,F,NA,NA,NA,NA,NA
+White mustard,Sinapis alba,"MUSTARD, WHITE",oilseeds,other,F,NA,NA,NA,NA,NA
+Asparagus,Asparagus officinalis,ASPARAGUS,veg_melon,leafy_stem,F,NA,NA,NA,NA,NA
+Seashore Paspalum,Paspalum vaginatum,SEASHORE PASPALUM,NA,NA,T,grass,NA,NA,NA,NA
+Velvet bean,Mucuna pruriens,VELVETBEAN,grasses_fodder,annual,F,NA,NA,NA,NA,NA
+Orchard grass,Dactylis glomerata,ORCHARDGRASS,grasses_fodder,perennial,F,NA,NA,NA,NA,NA
+Vinca,Vinca,VINCA,NA,NA,T,flower,NA,NA,NA,NA
+Artichoke,Cynara scolymus,ARTICHOKE,veg_melon,leafy_stem,F,NA,NA,NA,NA,NA
+Geranium,Geranium,NA,NA,NA,T,flower,NA,NA,NA,NA
+Grapefruit,Citrus x Paradisi,NA,fruits_nuts,citrus,F,NA,NA,NA,NA,NA
+Avocado,Persea americana,NA,fruits_nuts,tropical,F,NA,NA,NA,NA,NA
+Trumpet vine,Campsis radicans,Campsis,NA,NA,T,flower,NA,NA,NA,NA
+Winterflowering cherry,Prunus subhirtella,NA,NA,NA,T,tree,NA,NA,NA,NA
+Carnation,Dianthus caryophyllus,Dianthus,NA,NA,T,flower,NA,NA,NA,NA
+Amelanchier,Amelanchier canadensis,NA,NA,NA,T,tree,NA,NA,NA,NA
+Chinese crabapple,Malus hupehensis,NA,NA,NA,T,tree,NA,NA,NA,NA
+Allegheny serviceberry,Amelanchier laevis,NA,NA,NA,T,tree,NA,NA,NA,NA
+Japanese maple,Acer palmatum,NA,NA,NA,T,tree,NA,NA,NA,NA
+Forsythia,Forsythia,NA,NA,NA,T,flower,NA,NA,NA,NA
+Caladium,Caladium,NA,NA,NA,T,flower,NA,NA,NA,NA
+Guzmania,Guzmania,NA,NA,NA,T,flower,NA,NA,NA,NA
+Indian hawthorn,Rhaphiolepis x delacourii,Rhaphiolepis,NA,NA,T,shrub,NA,NA,NA,NA
+Zelkova serrata,Zelkova serrata,NA,NA,NA,T,tree,NA,NA,NA,NA
+Indian mallow,Abutilon,NA,NA,NA,T,shrub,NA,NA,NA,NA
+Blue pimpernel,Anagallis monelli,Anagallis,NA,NA,T,flower,NA,NA,NA,NA
+Boltonia,Boltonia,NA,NA,NA,T,flower,NA,NA,NA,NA
+Bottlebrush,Callistemon,NA,NA,NA,T,flower,NA,NA,NA,NA
+Blue bells,Browallia speciosa,Browallia,NA,NA,T,flower,NA,NA,NA,NA
+Easter cactus,Hatiora √ó graeseri,Cactaceae,NA,NA,T,flower,NA,NA,NA,NA
+Aspen,Populus,NA,NA,NA,T,tree,NA,NA,NA,NA
+Chestnut,Castanea,NA,fruits_nuts,nuts,F,NA,NA,NA,NA,NA
+Horse chestnut,Aesculus,Buckeye,NA,NA,T,tree,NA,NA,NA,NA
+Dahlia,Dahlia,NA,NA,NA,T,flower,NA,NA,NA,NA
+Distylium,Distylium,NA,NA,NA,T,shrub,NA,NA,NA,NA
+Echinacea,Echinacea,NA,NA,NA,T,flower,NA,NA,NA,NA
+Fortunes spindle,Euonymus fortunei,NA,NA,NA,T,shrub,NA,NA,NA,NA
+Blanket flower,Gaillardia,NA,NA,NA,T,flower,NA,NA,NA,NA
+Gardenia,Gardenia jasminoides,Gardenia,NA,NA,T,flower,NA,NA,NA,NA
+Goatsbeard,Aruncus dioicus,Goatsbeard,NA,NA,T,shrub,NA,NA,NA,NA
+Fountaingrasses,Pennisetum,NA,NA,NA,T,grass,NA,NA,NA,NA
+Holly,Ilex hybrid,NA,NA,NA,T,shrub,NA,NA,NA,NA
+Kiwi,Actinidia deliciosa,Kiwifruit,fruits_nuts,berries,F,NA,NA,NA,NA,NA
+Lantana,Lantana,NA,NA,NA,T,flower,NA,NA,NA,NA
+Mahaleb cherry,Prunus mahaleb,Mahaleb,fruits_nuts,pome_stone,F,NA,NA,NA,NA,should rootstock be its own catagory?
+Mandarin,Citrus reticulata,NA,fruits_nuts,citrus,F,NA,NA,NA,NA,NA
+Mint,Mentha,NA,spice_crops,aromatic,F,NA,NA,NA,NA,NA
+Pecan,Carya illinoinensis,NA,fruits_nuts,nuts,F,NA,NA,NA,NA,NA
+Pelargonium graveolens,Pelargonium graveolens,NA,NA,NA,T,shrub,NA,NA,NA,NA
+Beardtongue,Penstemon,NA,NA,NA,T,shrub,NA,NA,NA,NA
+Norway maple,Acer platanoides,NA,NA,NA,T,tree,NA,NA,NA,NA
+Pomegranate,Punica granatum,NA,fruits_nuts,other,F,NA,NA,NA,NA,NA
+Swamp Spanish oak,Quercus palustris,NA,NA,NA,T,tree,NA,NA,NA,NA
+Redwood,Sequoia sempervirens,NA,NA,NA,T,tree,NA,NA,NA,NA
+Locusts,Robinia,NA,NA,NA,T,tree,NA,NA,NA,NA
+Rosemary,Salvia rosmarinus,NA,spice_crops,aromatic,F,NA,NA,NA,NA,NA
+Honeysuckle Scabios,Scabiosa,Scabious,NA,NA,T,shrub,NA,NA,NA,NA
+Seaside alder,Alnus maritima,NA,NA,NA,T,shrub,NA,NA,NA,NA
+Japanese pagoda,Sophora japonica,NA,NA,NA,T,tree,NA,NA,NA,NA
+Sugar cane,Saccharum officinarum,NA,sugar_crops,sugar_cane,F,NA,NA,NA,NA,NA
+Orange,Citrus sinesis,Sweet orange tree,fruits_nuts,citrus,F,NA,NA,NA,NA,NA
+Northern white cedar,Thuja occidentalis,Thuja,NA,NA,T,tree,NA,NA,NA,NA
+Chastetree,Vitex agnus-castus,NA,medicinal,medicinal,F,NA,NA,NA,NA,NA
+Chinese chastetree,Vitex negundo,NA,medicinal,medicinal,F,NA,NA,NA,NA,NA
+Cherry (sweet),Prunus avium,Cherry,fruits_nuts,pome_stone,F,NA,NA,NA,NA,NA
+Cherry,Prunus avium,Cherry,fruits_nuts,pome_stone,F,NA,NA,NA,NA,NA
+Lemongrass,Cymbopogon,NA,spice_crops,aromatic,F,NA,NA,NA,NA,NA
+Spider Flower,Grevillea,NA,NA,NA,T,flower,NA,NA,NA,NA
+Olive,Olea europaea,NA,oilseeds,permanent,F,NA,NA,NA,NA,NA
+Leyland cypress,Cupressocyparis,NA,NA,NA,T,tree,NA,NA,NA,NA
+Gasteraloe succulent,Gasteraloe,NA,NA,NA,T,shrub,NA,NA,NA,NA
+Heucherella,Heucherella,NA,NA,NA,T,shrub,NA,NA,NA,NA
+Mangave succulent,Mangave,NA,NA,NA,T,shrub,NA,NA,NA,NA
+Sedoro,Sedum x sedoro,NA,NA,NA,T,shrub,NA,NA,NA,NA
+generic maple,Acer,NA,NA,NA,T,tree,NA,NA,NA,NA
+generic fir,Abies,NA,NA,NA,T,tree,NA,NA,NA,NA
+Yarrow,Achillea,NA,NA,NA,T,flower,NA,NA,NA,NA
+Hop,Cannabaceae,Hops,spice_crops,aromatic,F,NA,NA,NA,NA,NA
+Verbena,Verbena officinalis,vervain,NA,NA,T,flower,NA,NA,NA,NA
+Begonia,Begonia,NA,NA,NA,T,flower,NA,NA,NA,NA
+Widow's thrill,Kalanchoe,NA,NA,NA,T,flower,NA,NA,NA,NA
+Lily,Lillium,NA,NA,NA,T,flower,NA,NA,NA,NA
+Philodendron,Araceae,NA,NA,NA,T,house_plant,NA,NA,NA,NA
+Rubber,Ficus elastica,NA,non_food,rubber,F,NA,NA,NA,NA,NA
+Poinsettia,Euphorbia pulcherrima,NA,NA,NA,T,flower,NA,NA,NA,NA
+Touch-me-not,Impatiens,NA,NA,NA,T,flower,NA,NA,NA,NA
+Orchid,Orchidaceae,NA,NA,NA,T,flower,NA,NA,NA,NA
+Fern,Polypodiopsida,NA,NA,NA,T,flower,NA,NA,NA,NA
+African violet,Streptocarpus sect. Saintpaulia,NA,NA,NA,T,flower,NA,NA,NA,NA
+Peony,Paeonia,NA,NA,NA,T,flower,NA,NA,NA,NA
+Iris,Iridaceae,NA,NA,NA,T,flower,NA,NA,NA,NA
+Fuchsia,Fuchsia,NA,NA,NA,T,flower,NA,NA,NA,NA
+Petunia,Petunia _ hybrida,NA,NA,NA,T,flower,NA,NA,NA,NA
+Mushroom,Mushroom,NA,veg_melon,mushroom,F,NA,NA,NA,NA,NA
+Heuchera,Heuchera,Coral bells,NA,NA,T,flower,NA,NA,NA,NA
+Lemon,Citrus x limon,NA,fruits_nuts,citrus,F,NA,NA,NA,NA,NA
+Lime,Citrus,NA,fruits_nuts,citrus,F,NA,NA,NA,NA,NA
+Cherimoya,Annona cherimola,NA,fruits_nuts,tropical,F,NA,NA,NA,NA,NA
+Pineapple,Ananas comosus,NA,fruits_nuts,tropical,F,NA,NA,NA,NA,NA
+Tangerine,Citrus tangerina,NA,fruits_nuts,citrus,F,NA,NA,NA,NA,NA
+Macadamia,Macadamia,NA,fruits_nuts,nuts,F,NA,NA,NA,NA,NA
+Loquat,Eriobotrya japonica,NA,fruits_nuts,citrus,F,NA,NA,NA,NA,NA
+Mulberry,Morus,NA,fruits_nuts,berries,F,NA,NA,NA,NA,NA
+Bramble,Rubus,NA,fruits_nuts,berries,F,NA,NA,NA,NA,NA
+Mango,Mangifera indica,NA,fruits_nuts,tropical,F,NA,NA,NA,NA,NA
+Rhubarb,Rheum rhabarbarum,NA,veg_melon,leafy_stem,F,NA,NA,NA,NA,NA
+Tangelo,Citrus _ tangelo,NA,fruits_nuts,citrus,F,NA,NA,NA,NA,NA
+Garlic,Allium,NA,veg_melon,root_bulb_tuber,F,NA,NA,NA,NA,NA
+Crabapple,NA,crab apple,NA,NA,T,tree,NA,NA,NA,NA
+Banana,Musa,NA,fruits_nuts,tropical,F,NA,NA,NA,NA,NA
+Cannabis,NA,NA,non_food,cannabis,F,NA,NA,NA,NA,NA
+Hican,Carya,NA,fruits_nuts,nuts,F,NA,NA,NA,NA,NA
+Agapanthus,,,,,T,,,,,
+Anthurium,,,,,T,,,,,
+Arugula,Eruca sativa,"Arugula - Rocket, Wild",veg_melon,leafy_stem,F,NA,NA,NA,NA,NA
+Beggarticks,Bidens frondosa,,,,T,,,,,
+Calendula,Calendula officinalis,Marigold,,,T,,,,,
+Calibrachoa,,,,,T,,,,,
+Camellia,,,,,T,,,,,
+"Canary Grass, Reed",Phalaris arundinacea,,,,T,,,,,
+Canna,,,,,T,,,,,
+Coffee,Coffea arabica,NA,bev_crops,coffee,F,,,,,
+Crabgrass,,,,,T,,,,,
+Creeping Foxtail,,,,,T,,,,,
+Eggplant,Solanum melongena,,veg_melon,fruitbearing,F,,,,,
+False Cyprus,,,,,T,,,,,
+Fingergrass,,,,,T,,,,,
+Flax,Linum usitatissimum,,non_food,fibre,T,,,,,
+"Foxtail, Restharrow",,,,,T,,,,,
+Gomphrena,,,,,T,,,,,
+Hemp,Cannabis Sativa,NA,non_food,fibre,F,NA,NA,NA,NA,NA
+Lentil,Vicia lens,,leguminous,lentil,F,,,,,
+Magnolia,,,,,T,,,,,
+Mustard,Brassica nigra,,oilseeds,mustard,F,,,,,
+"Mustard, Ethiopian",Brassica carinata,,oilseeds,mustard,F,,,,,
+Nightshade,,,,,T,,,,,
+Oleander,,,,,T,,,,,
+Pachira,,,,,T,,,,,
+Pennywort,,,,,T,,,,,
+Phacelia,,,,,T,,,,,
+Phlox,,,,,T,,,,,
+Quinoa,,,cereals,other,F,,,,,
+Raphanobrassica,,,,,T,,,,,
+Rhodesgrass,,,,,T,,,,,
+Sesame,,,oilseeds,sesame,F,,,,,
+Spinach,,,veg_melon,leafy_stem,F,,,,,
+"Stock, Common",,,,,T,,,,,
+Zinnia,,,,,T,,,,,
+"Aster, China",,,,,T,,,,,
+Bluegrass,,,,,T,,,,,
+Phalaenopsis,,,,,T,,,,,

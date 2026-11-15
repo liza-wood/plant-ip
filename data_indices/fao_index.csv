@@ -1,0 +1,222 @@
+﻿crop_name_common,crop_name_scientific,fao_class1,fao_class2
+Nude oats,Avena nuda,cereals,oats
+Oat,Avena sativa,cereals,oats
+Teff,Eragrostis tef,cereals,other
+Barley,Hordeum vulgare,cereals,barley
+Rice,Oryza sativa,cereals,rice
+Pearl millet,Pennisetum glaucum,cereals,millets
+Fonio,Digitaria exilis,cereals,millets
+Rye,Secale cereale,cereals,rye
+Sorghum,Sorghum bicolor,cereals,sorghum
+Wheat,Triticum aestivum,cereals,wheat
+Durum wheat,Triticum durum,cereals,wheat
+Corn,Zea maize,cereals,maize
+Triticale,Triticum x Secale,cereals,other
+Dragon fruit,Hylocereus undatus,fruits_nuts,tropical
+Papaya,Carica papaya,fruits_nuts,tropical
+Paw paw,Asimina triloba,fruits_nuts,tropical
+Date,Phoenix dactylifera,fruits_nuts,tropical
+Hazelnut,Corylus avellana,fruits_nuts,nuts
+Fig,Ficus carica,fruits_nuts,tropical
+Strawberry,Fragaria x ananassa,fruits_nuts,berries
+Red currant,Ribes rubrum,fruits_nuts,berries
+Black currant,Ribes nigrum,fruits_nuts,berries
+Walnut,Juglans regia,fruits_nuts,nuts
+Apple,Malus domestica,fruits_nuts,pome_stone
+Pistachio,Pistacia vera,fruits_nuts,nuts
+Almond,Prunus amygdalus,fruits_nuts,nuts
+Apricot,Prunus armeniaca,fruits_nuts,pome_stone
+Cherry (sour),Prunus cerasus,fruits_nuts,pome_stone
+Prune Plum,Prunus domestica,fruits_nuts,pome_stone
+Pluot,Prunus domestica,fruits_nuts,pome_stone
+Weaping plum,Prunus cerasifera,fruits_nuts,pome_stone
+Plumcot,Prunus spp.,fruits_nuts,pome_stone
+Peach,Prunus persica,fruits_nuts,pome_stone
+Nectarine,Prunus persica var. nucipersica,fruits_nuts,pome_stone
+Flowering Pear,Pyrus calleryana,fruits_nuts,pome_stone
+Pear,Pyrus communis,fruits_nuts,pome_stone
+Quince,Cydonia oblonga,fruits_nuts,pome_stone
+Persimmon,Diospyros kaki,fruits_nuts,tropical
+Guava,Psidium guajava,fruits_nuts,tropical
+Brambleberry,Rubus,fruits_nuts,berries
+Blackberry,Rubus fruticosus,fruits_nuts,berries
+Red raspberry,Rubus idaeus,fruits_nuts,berries
+Black raspberry,Rubus occidentalis,fruits_nuts,berries
+Raspberry,Rubus,fruits_nuts,berries
+Blueberry,Vaccinium corymbosum,fruits_nuts,berries
+Cranberry,Vaccinium Oxycoccus,fruits_nuts,berries
+Red bayberry,Myrica rubra,fruits_nuts,berries
+Citrus Cultivars,Citrus,fruits_nuts,citrus
+Grape (riparia),Vitis riparia,fruits_nuts,grapes
+Grape (rufotomentosa),Vitis rufotomentosa,fruits_nuts,grapes
+Grape (rupestris),Vitis rupestris,fruits_nuts,grapes
+Grape (vinifera),Vitis vinifera,fruits_nuts,grapes
+Grape,Vitis,fruits_nuts,grapes
+Berries,NA,fruits_nuts,berries
+Plantain,Musa sapientum,fruits_nuts,tropical
+Grapefruit,Citrus x Paradisi,fruits_nuts,citrus
+Avocado,Persea americana,fruits_nuts,tropical
+Passionfruit,Passiflora edulis,fruits_nuts,tropical
+Chestnut,Castanea,fruits_nuts,nuts
+Kiwi,Actinidia deliciosa,fruits_nuts,berries
+Mahaleb cherry,Prunus mahaleb,fruits_nuts,pome_stone
+Mandarin,Citrus reticulata,fruits_nuts,citrus
+Pecan,Carya illinoinensis,fruits_nuts,nuts
+Pomegranate,Punica granatum,fruits_nuts,other
+Orange,Citrus sinesis,fruits_nuts,citrus
+Pomelo,Citrus grandis,fruits_nuts,citrus
+Cherry (sweet),Prunus avium,fruits_nuts,pome_stone
+Cherry,Prunus avium,fruits_nuts,pome_stone
+Lemon,Citrus x limon,fruits_nuts,citrus
+Lime,Citrus,fruits_nuts,citrus
+Cherimoya,Annona cherimola,fruits_nuts,tropical
+Pineapple,Ananas comosus,fruits_nuts,tropical
+Tangerine,Citrus tangerina,fruits_nuts,citrus
+Macadamia,Macadamia,fruits_nuts,nuts
+Loquat,Eriobotrya japonica,fruits_nuts,citrus
+Mulberry,Morus,fruits_nuts,berries
+Bramble,Rubus,fruits_nuts,berries
+Mango,Mangifera indica,fruits_nuts,tropical
+Tangelo,Citrus _ tangelo,fruits_nuts,citrus
+Banana,Musa,fruits_nuts,tropical
+Hican,Carya,fruits_nuts,nuts
+Chickpea milkvetch,Astragalus cicer,grasses_fodder,perennial
+Meadow Bromegrass,Bromus biebersteinii,grasses_fodder,annual
+Illinois Bundleflower,Desmanthus illinoensis,grasses_fodder,perennial
+Bundleflower,Desmanthus subulatus,grasses_fodder,perennial
+Prostrate Bundleflower,Desmanthus virgatus,grasses_fodder,perennial
+Quackgrass,Elymus repens,grasses_fodder,perennial
+Annual Ryegrass,Lolium multiflorum,grasses_fodder,annual
+Perrenial Ryegrass,Lolium perenne,grasses_fodder,perennial
+Birdsfoot Trefoil,Lotus corniculatus,grasses_fodder,perennial
+Medic,Medicago lupulina,grasses_fodder,annual
+Bur clover,Medicago polymorpha,grasses_fodder,annual
+Alfalfa,Medicago sativa,grasses_fodder,perennial
+White sweetclover,Melilotus albus Medik.,grasses_fodder,annual
+Switchgrass,Panicum virgatum,grasses_fodder,perennial
+Timothy grass,Phleum pratense,grasses_fodder,perennial
+Field pennycress,Thlaspe arvense,grasses_fodder,annual
+Clover,Trifolium ambiguum,grasses_fodder,perennial
+Clover (ladino),Trifolium repens,grasses_fodder,perennial
+Arrowleaf Clover,Trifolium vesiculosum,grasses_fodder,annual
+Hairy Vetch,Vicia villosa,grasses_fodder,annual
+Radish (fodder),Raphanus sativus,grasses_fodder,NA
+Dichondra,Dichondra,grasses_fodder,perennial
+Sunn hemp,Crotalaria juncea,grasses_fodder,annual
+Brachiaria,Brachiaria mutica,grasses_fodder,perennial
+Bahiagrass,Paspalum notatum,grasses_fodder,perennial
+Rescuegrass,Bromus catharticus,grasses_fodder,perennial
+Big bluestem,Andropogon gerardi,grasses_fodder,perennial
+Eastern gamagrass,Tripsacum dactyloides,grasses_fodder,perennial
+Crested hair-grass,Koeleria macrantha,grasses_fodder,perennial
+Crested dogtail,Cynosurus cristatus,grasses_fodder,perennial
+Atratum,Paspalum atratum,grasses_fodder,perennial
+Lespedeza striata,Lespedeza striata,grasses_fodder,annual
+Hardin grass,Phalaris aquatica,grasses_fodder,perennial
+Meadow Fescue,Festuca pratensis,grasses_fodder,perennial
+Laurisagrass,Laurisagrass,grasses_fodder,NA
+Kleingrass,Panicum coloratum,grasses_fodder,perennial
+Sainfoin,Onobrychis,grasses_fodder,perennial
+Agrotricum,Agrotricum,grasses_fodder,perennial
+Weeping lovegrass,Eragrostis curvula,grasses_fodder,perennial
+Timothy grass,Phleum pratense,grasses_fodder,perennial
+Velvet bean,Mucuna pruriens,grasses_fodder,annual
+Orchard grass,Dactylis glomerata,grasses_fodder,perennial
+Lablab,Lablab purpureus,leguminous,other
+Dry bean,Phaseolus vulgaris,leguminous,beans
+Pea,Pisum sativum,leguminous,peas
+Faba bean,Vicia faba,leguminous,broad_bean
+Black-eyed pea,Vigna unguiculata,leguminous,cow_pea
+Guar,Cyamopsis tetragonoloba,leguminous,other
+Chickling vetch,Lathyrus sativus,leguminous,other
+Lima bean,Phaseolus lunatus,leguminous,other
+Lupins,Lupinus spp.,leguminous,other
+St. John's Wort,Hypericum calyciunum,medicinal,medicinal
+Flowering Currant,Ribes sanguineum,medicinal,medicinal
+Dandelion,Taraxacum kok-saghyz,medicinal,medicinal
+Caper spurge,Euphorbia lathyris,medicinal,medicinal
+Chastetree,Vitex agnus-castus,medicinal,medicinal
+Chinese chastetree,Vitex negundo,medicinal,medicinal
+Cotton,Gossypium hirsutum,non_food,fibre
+Tobacco,Nicotiana tabacum,non_food,tobacco
+Guayule,Parthenium argentatum,non_food,guayule
+Rubber,Ficus elastica,non_food,rubber
+Cannabis,NA,non_food,cannabis
+Peanut,Arachis hypogaea,oilseeds,groundnuts
+Camelina,Camelina sativa,oilseeds,other
+Safflower,Carthamus tinctorius,oilseeds,other
+Soybean,Glycine max,oilseeds,soya
+Meadowfoam,Limnanthes alba,oilseeds,other
+India mustard,Brassica juncea,oilseeds,other
+Sunflower,Helianthus annuus,oilseeds,other
+Castor bean,Ricinus communis,oilseeds,other
+Rapeseed,Brassica napus,oilseeds,other
+White mustard,Sinapis alba,oilseeds,other
+Olive,Olea europaea,oilseeds,permanent
+Coconut,Cocos nucifera,oilseeds,permanent
+Sesame,Sesamum indicum,oilseeds,other
+Sweet potato,Ipomoea batatas,root_tuber,sweet_potato
+Potato,Solanum tuberosum,root_tuber,potato
+Coffee,Coffea spp.,spice_crops,beverage
+Cacao,Theobroma cacao,spice_crops,beverage
+Sweet and chili pepper,Capsicum annuum,spice_crops,spice
+Habanero,Capsicum chinense,spice_crops,spice
+Pepper,Capsicum annuum,spice_crops,spice
+Black pepper,Piper nigrum,spice_crops,spice
+Oregano,Origanum vulgare,spice_crops,aromatic
+Savory,Satureja hortensis,spice_crops,aromatic
+Sage,Salvia,spice_crops,aromatic
+Chia,Salvia hispanica,spice_crops,seed
+Clove,Eugenia aromatica,spice_crops,aromatic
+Vanilla,Vanilla planifolia,spice_crops,aromatic
+Cinnamon,Cinnamomum verum,spice_crops,aromatic
+Ginger,Zingiber officinale,spice_crops,aromatic
+Ginseng,Panax ginseng,spice_crops,aromatic
+Parsley,Petroselinum crispum,spice_crops,aromatic
+Basil,Ocimum basilicum,spice_crops,aromatic
+Coriander,Coriandrum sativum,spice_crops,aromatic
+Ashitaba,Angelica keiskei,spice_crops,aromatic
+Fennel,Foeniculum vulgare,spice_crops,aromatic
+Mint,Mentha,spice_crops,aromatic
+Rosemary,Salvia rosmarinus,spice_crops,aromatic
+Lemongrass,Cymbopogon,spice_crops,aromatic
+Hop,Cannabaceae,spice_crops,aromatic
+Turmeric,Curcuma longa,spice_crops,aromatic
+Sugar maple (for syrup),Acer saccharum,sugar_crops,syrup
+Stevia,Stevia rebaudiana,sugar_crops,other_sugarcrops
+Beet,Beta vulgaris,sugar_crops,sugar_beet
+Sugar cane,Saccharum officinarum,sugar_crops,sugar_cane
+Onion,Allium cepa,veg_melon,root_bulb_tuber
+Cabbage,Brassica oleracea var.,veg_melon,leafy_stem
+Taro,Colocasia esculenta,veg_melon,root_bulb_tuber
+Cucumber,Cucumis sativus L.,veg_melon,fruitbearing
+Melon,Cucumis melo,veg_melon,fruitbearing
+Squash maxima,Cucurbita maxima,veg_melon,fruitbearing
+Pumpkin,Cucurbita spp.,veg_melon,fruitbearing
+Carrot,Daucus sativus,veg_melon,root_bulb_tuber
+Parnsip,Pastinaca sativa,veg_melon,root_bulb_tuber
+Tomato,Solanum lycopersicum,veg_melon,fruitbearing
+Eggplant,Solanum melongena,veg_melon,fruitbearing
+Kale,Brassica oleracea var. acephala,veg_melon,leafy_stem
+Endive,Cichorium endivia,veg_melon,leafy_stem
+Turnip,Brassica rapa,veg_melon,root_bulb_tuber
+Radish,Raphanus sativus,veg_melon,root_bulb_tuber
+Celery,Apium graveolens,veg_melon,leafy_stem
+Swiss chard,Beta vulgaris,veg_melon,leafy_stem
+Chicory,Cichorium intybus,veg_melon,leafy_stem
+Cauliflower,Brassica oleracea,veg_melon,leafy_stem
+Spinach,Spinacia oleracea,veg_melon,leafy_stem
+Rucola,Eruca spp.,veg_melon,leafy_stem
+Squash pepo,Cucurbita pepo,veg_melon,fruitbearing
+Broccoli raab,Brassica ruvo,veg_melon,leafy_stem
+Broccoli,Brassica oleracea,veg_melon,leafy_stem
+Squash,Cucurbita maxima,veg_melon,fruitbearing
+Pak-choi,Brassica rapa subsp. chinensis,veg_melon,leafy_stem
+Okra,Abelmoschus esculentus,veg_melon,leafy_stem
+Lettuce,Lactuca sativa,veg_melon,leafy_stem
+Asparagus,Asparagus officinalis,veg_melon,leafy_stem
+Artichoke,Cynara scolymus,veg_melon,leafy_stem
+Mushroom,Mushroom,veg_melon,mushroom
+Rhubarb,Rheum rhabarbarum,veg_melon,leafy_stem
+Garlic,Allium,veg_melon,root_bulb_tuber
+Linseed,Linum usitatissimum,oilseeds,other

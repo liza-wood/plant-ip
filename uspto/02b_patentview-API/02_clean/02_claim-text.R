@@ -11,9 +11,62 @@ uspto <- uspto[, c("patent_id", "patent_title", "patent_abstract", "patent_type"
 table(uspto$patent_type)
 uspto <- left_join(uspto, crops[c('patent_id', 'cpc_group_id', 'fao_crop_common', 'has_A01H134')])
 
-claims <- claims[claims$patent_id %in% uspto$patent_id,]
+claims <- data.frame(claims[claims$patent_id %in% uspto$patent_id,])
 
-# 00. Manually add claims based on missing vectors below ----
+# Check for missing claims
+
+# 00. Set up claims ----
+no_claim_atall <- c()
+no_claim1 <- c()
+missing_some_claims <- c()
+for(i in 1:nrow(uspto)){
+  all_claims <- claims[claims$patent_id == uspto$patent_id[i],]
+  all_claims <- arrange(all_claims, claim_sequence)
+  
+  ## There seem to be plenty where the last claim is duplicated
+  seq_col = which(colnames(all_claims) == "claim_sequence")
+  duplicate_row = which(duplicated(all_claims[,-(seq_col)]))
+  if(length(duplicate_row) > 0){
+    all_claims = all_claims[-duplicate_row,]
+  }
+  
+  claims_in_order = as.numeric(sort(str_pad(all_claims$claim_number, 3, pad = "0")))
+  if(F %in% unique(claims_in_order == 1:nrow(all_claims))){
+    # These are patents that don't have every claim number
+    missing_some_claims <- c(missing_some_claims, uspto$patent_id[i])
+  }
+  if(nrow(all_claims) > 0){
+    
+    claims1 <- all_claims[all_claims$claim_sequence == 0,]
+    if(nrow(claims1) > 0){
+      uspto$claim1_text[i] <- trimws(str_remove_all(claims1$claim_text, '^1\\s\\.|^1\\.'))
+      ##Mostly want to look only at the first 7 words
+      uspto$first_seven_words[i] <- word(uspto$claim1_text[i], 1, 7)
+    } else {
+      no_claim1 <- c(no_claim1, uspto$patent_id[i])
+      uspto$claim1_text[i] <- NA
+      uspto$first_seven_words[i] <- NA
+    }
+    
+    all_claims <- paste(str_remove_all(all_claims$claim_text, '^\\d{1,2}\\.\\s?'), 
+                        collapse = ";; ")
+    uspto$all_claims[i] <- all_claims
+  } else {
+    no_claim_atall <- c(no_claim_atall, uspto$patent_id[i])
+  }
+  
+  # 87 do not have claim text, but in many cases they just don't have a claim 0
+  uspto$first_seven_words[i] <- ifelse(is.na(uspto$first_seven_words[i]), 
+                                       word(uspto$all_claims[i], 1, 7), uspto$first_seven_words[i])
+  uspto$claim1_text[i] <- ifelse(is.na(uspto$claim1_text[i]), 
+                                 all_claims, uspto$claim1_text[i])
+}
+
+no_claim_atall # some 320 PPs, but only using utility patents for next cleaning step
+no_claim1 
+missing_some_claims 
+
+# 01. Manually add claims based on missing vectors below ----
 ## Missing all claims ----
 # Only one was missing all of the claims 
 claim1 = c("5354942", 0, "1. Inbred corn seed designated PHEM9 and having ATCC Accession No. 75642.", NA, 1, 0)
@@ -208,16 +261,7 @@ claims <- rbind(claims, add_claim)
 add_claim = c("6333452", 0, "1. Hybrid maize seed designated 31G98, representative seed of said hybrid 31G98 having been deposited under ATCC accession number PTA-3658.", NA, 1, 0)
 claims <- rbind(claims, add_claim)
 
-
-## Missing random claims ----
-missing_some_claims[!str_detect(missing_some_claims, '^PP')]
-# 211 missing some random claims. But because I am using only claim 1 to classify, I will not re-add
-
-all_claims <- claims[claims$patent_id == 6169190,]
-as.numeric(sort(str_pad(all_claims$claim_number, 3, pad = "0")))
-
-
-# 0. Set up claims ----
+# 2. Run again and keep iterating until clean ----
 no_claim_atall <- c()
 no_claim1 <- c()
 missing_some_claims <- c()
@@ -263,5 +307,16 @@ for(i in 1:nrow(uspto)){
   uspto$claim1_text[i] <- ifelse(is.na(uspto$claim1_text[i]), 
                                  all_claims, uspto$claim1_text[i])
 }
+
+no_claim_atall
+no_claim1 
+missing_some_claims 
+
+## Do some checks  ----
+missing_some_claims[!str_detect(missing_some_claims, '^PP')]
+
+all_claims <- claims[claims$patent_id == 6169190,]
+as.numeric(sort(str_pad(all_claims$claim_number, 3, pad = "0")))
+
 
 saveRDS(uspto, paste0(DATA_DIR, 'data_clean/uspto/uspto_claims_clean.RDS'))

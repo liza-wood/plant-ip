@@ -74,6 +74,4 @@ for(i in reruns){
 }
 
 saveRDS(continuity_list, paste0(DATA_DIR,
-                                'data_raw/uspto/continuity_list.RDS'))
-
-
+                                'data_raw/uspto/uspto_continuity.RDS'))

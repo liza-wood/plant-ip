@@ -132,4 +132,4 @@ pp_df$patent_type = "plant"
 up_df$patent_type = "utility"
 uspto <- rbind(up_df, pp_df)
 
-saveRDS(uspto, '~/Dropbox/plant_ip/data_raw/uspto/uspto_raw.RDS')
+saveRDS(uspto, paste0(DATA_DIR,'data_raw/uspto/uspto_raw.RDS'))

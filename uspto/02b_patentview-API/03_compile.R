@@ -35,7 +35,7 @@ df <- readRDS(paste0(DATA_DIR, 'patent_bargain/df_00.RDS'))
 df <- df[df$variety == T, c('patent_id', 'application_id', 'filing_date', 'patent_date',
                             'patent_title', 'claim1_text', 'all_claims')]
 df$application_id = stringr::str_remove(df$application_id, "\\/")
-family_df <- readRDS(paste0(DATA_DIR, 'patent_bargain/continuity_families.RDS'))
+family_df <- readRDS(paste0(DATA_DIR, 'patent_bargain/uspto_continuity.RDS'))
 
 df <- left_join(df, family_df)
 #saveRDS(df, paste0(DATA_DIR, 'patent_bargain/df_02.RDS'))
